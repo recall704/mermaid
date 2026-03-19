@@ -8,7 +8,7 @@ Use this file for shared Mermaid rules, Markdown output constraints, debugging s
 
 Most Mermaid snippets follow this shape:
 
-```mermaid
+```
 diagramType
   body
 ```
